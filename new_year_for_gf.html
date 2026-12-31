@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d20">
+<title>Untuk Kamu — Happy New Year ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--bg:#100d20;--pink:#ff9fbd;--cream:#fff2e8;--muted:#c6b8ce}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 15% 15%,#66315b55,transparent 42%),radial-gradient(ellipse at 85% 80%,#263e6955,transparent 45%);z-index:-2}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(1px 1px at 10% 20%,#fff 99%,transparent),radial-gradient(2px 2px at 70% 15%,#ffd6e3 99%,transparent),radial-gradient(1px 1px at 40% 70%,#fff 99%,transparent),radial-gradient(1px 1px at 90% 55%,#fff 99%,transparent),radial-gradient(2px 2px at 20% 85%,#ffd6e3 99%,transparent);background-size:280px 260px;opacity:.65}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:4}
+main{width:min(900px,100%);margin:auto;padding:24px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0;color:#d7c7d6;font-size:12px;letter-spacing:.13em;text-transform:uppercase}
+.dot{width:7px;height:7px;background:#ff9fbd;border-radius:50%;display:inline-block;margin-right:8px;box-shadow:0 0 12px #ff9fbd}
+.hero{min-height:82vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:65px 0 50px}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--pink);margin-bottom:22px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(58px,13vw,116px);line-height:.9;font-weight:500;letter-spacing:-.06em;margin:0}
+h1 em{color:var(--pink);font-weight:500}
+.sub{color:var(--muted);font-size:14px;line-height:1.8;max-width:440px;margin:28px auto 0}
+.scroll{position:absolute;bottom:22px;color:#9d8ba5;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.scroll:after{content:"";display:block;width:1px;height:32px;background:linear-gradient(var(--pink),transparent);margin:12px auto 0}
+.glow{position:absolute;width:220px;height:220px;border-radius:50%;background:#ff8db51a;filter:blur(45px);z-index:-1}
+.section{padding:75px 0;text-align:center}
+.kicker{font-size:10px;letter-spacing:.25em;color:var(--pink);text-transform:uppercase}
+h2{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(32px,7vw,52px);line-height:1.15;margin:16px 0 22px}
+.message{max-width:620px;margin:auto;color:#e2d5df;font-size:15px;line-height:2}
+.message p{margin:0 0 18px}
+.note{margin:45px auto 0;max-width:480px;padding:28px 25px;border:1px solid #ffffff20;border-radius:18px;background:linear-gradient(135deg,#ffffff0b,#ffffff04);box-shadow:0 20px 80px #0003}
+.note .heart{font-size:25px;color:var(--pink);margin-bottom:12px}
+.note p{font-family:'Playfair Display',serif;font-size:22px;line-height:1.5;margin:0}
+.counter{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:30px 0}
+.unit{min-width:75px;padding:15px 12px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff08}
+.unit strong{display:block;font-size:27px;font-weight:500;color:#fff}
+.unit span{font-size:9px;letter-spacing:.16em;color:#bcaec2;text-transform:uppercase}
+button{border:1px solid #ffb3ca88;background:#ff9fbd;color:#271323;border-radius:99px;padding:14px 24px;font:600 12px 'DM Sans';letter-spacing:.05em;cursor:pointer;transition:.25s;box-shadow:0 8px 30px #ff9fbd30}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 35px #ff9fbd55}
+footer{text-align:center;color:#8e8098;font-size:11px;letter-spacing:.08em;padding:45px 0 10px}
+footer span{color:var(--pink)}
+.fade{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.fade.show{opacity:1;transform:none}
+@media(max-width:520px){main{padding-left:20px;padding-right:20px}.hero{min-height:78vh}.message{font-size:14px}.section{padding:55px 0}}
+</style>
+</head>
+<body>
+<div class="stars"></div><canvas id="fireworks"></canvas>
+<main>
+<nav><span><i class="dot"></i>a little something for you</span><span>31.12.26</span></nav>
+<section class="hero">
+<div class="glow"></div>
+<div class="eyebrow">one more year, with you in my heart</div>
+<h1>Happy<br><em>New Year.</em></h1>
+<p class="sub">Untuk seseorang yang membuat hari-hari biasa terasa jauh lebih istimewa.</p>
+<div class="scroll">scroll a little</div>
+</section>
+<section class="section fade">
+<div class="kicker">dear you</div>
+<h2>Untuk tahun yang baru,<br>dan kita yang terus bertumbuh.</h2>
+<div class="message">
+<p>Terima kasih sudah menjadi bagian indah dari perjalanan tahun ini. Untuk tawa kecil, cerita random, perhatian sederhana, dan semua momen yang mungkin terlihat biasa — tapi selalu punya tempat spesial di hatiku.</p>
+<p>Aku nggak tahu semua hal yang akan kita temui di tahun depan. Mungkin ada hari yang melelahkan, rencana yang berubah, atau hal-hal baru yang belum pernah kita bayangkan.</p>
+<p>Tapi aku berharap kita tetap saling memilih. Tetap saling mendengar, saling menguatkan, dan menemukan alasan untuk tertawa bersama, bahkan di hari yang paling sederhana.</p>
+</div>
+<div class="note"><div class="heart">♡</div><p>Semoga tahun barumu dipenuhi hal-hal baik. Dan semoga aku masih boleh jadi salah satu bagian kecil dari bahagiamu.</p></div>
+</section>
+<section class="section fade">
+<div class="kicker">a fresh chapter begins</div>
+<h2>Here’s to <em style="color:var(--pink)">2027</em></h2>
+<p class="sub">Bukan tentang punya tahun yang sempurna. Cukup tentang melewati setiap cerita, satu per satu, bersama orang yang tepat.</p>
+<div class="counter" id="counter">
+<div class="unit"><strong id="days">00</strong><span>Days</span></div>
+<div class="unit"><strong id="hours">00</strong><span>Hours</span></div>
+<div class="unit"><strong id="mins">00</strong><span>Minutes</span></div>
+<div class="unit"><strong id="secs">00</strong><span>Seconds</span></div>
+</div>
+<button id="wish">Make a little wish ✨</button>
+<p id="wishText" style="min-height:24px;color:var(--pink);font-size:13px;margin-top:22px"></p>
+</section>
+<footer>made with <span>♡</span>, just for you · 2027</footer>
+</main>
+<script>
+const target=new Date('2027-01-01T00:00:00+07:00').getTime();
+function tick(){let d=Math.max(0,target-Date.now());const vals=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));if(d===0)document.querySelector('.counter').style.opacity='.55'}
+tick();setInterval(tick,1000);
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});document.querySelectorAll('.fade').forEach(el=>observer.observe(el));
+const wishes=['Semoga lebih banyak tawa yang kita bagi. ♡','Semoga semua langkahmu dimudahkan. ✨','Semoga hal-hal baik selalu menemukanmu.','Semoga kita punya lebih banyak cerita indah. ♡'];
+document.getElementById('wish').addEventListener('click',()=>{document.getElementById('wishText').textContent=wishes[Math.floor(Math.random()*wishes.length)];burst(innerWidth/2,innerHeight*.68,90)});
+const c=document.getElementById('fireworks'),ctx=c.getContext('2d');let parts=[];
+function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}resize();addEventListener('resize',resize);
+function burst(x,y,n=55){for(let i=0;i<n;i++){let a=Math.random()*Math.PI*2,s=1+Math.random()*4;parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:55+Math.random()*30,max:85,r:1+Math.random()*2,h:Math.random()>.5?340: thirty()})}}
+function thirty(){return 35+Math.random()*25}
+let last=0;function draw(t){ctx.clearRect(0,0,innerWidth,innerHeight);if(t-last>1700){if(Math.random()>.25)burst(Math.random()*innerWidth,Math.random()*innerHeight*.55,38);last=t}parts=parts.filter(p=>p.life>0);for(const p of parts){p.x+=p.vx;p.y+=p.vy;p.vy+=.018;p.vx*=.99;p.life--;ctx.globalAlpha=Math.max(0,p.life/p.max);ctx.fillStyle=`hsl(${p.h},85%,75%)`;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;requestAnimationFrame(draw)}requestAnimationFrame(draw);
+</script>
+</body></html>
